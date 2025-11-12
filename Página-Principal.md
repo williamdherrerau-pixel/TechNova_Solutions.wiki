@@ -19,3 +19,5 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 - [Plan de mercado](Plan_de_Mercado)
 - [Marcas y comunicación](Marcas_y_Comunicacion)
 - [Estudio de mercado](Estudio_de_Mercado)
+- [Conclusión](Conclusión)
+
