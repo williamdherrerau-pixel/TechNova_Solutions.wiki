@@ -27,6 +27,3 @@
 
 ---
 
-## Conclusión
-TechNova Solutions se consolida como una empresa de base tecnológica con alto potencial en el mercado colombiano de PYMEs.  
-Su enfoque en **diferenciación, innovación y atención personalizada** la posiciona como un aliado estratégico para la transformación digital empresarial.
