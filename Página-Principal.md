@@ -1,6 +1,6 @@
 # 🧭 Inicio
 
-Bienvenido al Wiki de **TechNova Solutions S.A.S.**, un proyecto enfocado en el desarrollo de soluciones tecnológicas innovadoras que impulsan la transformación digital de pequeñas y medianas empresas.
+Bienvenido a TechNova Solutions S.A.S, un proyecto enfocado en el desarrollo de soluciones tecnológicas innovadoras que impulsan la transformación digital de pequeñas y medianas empresas.
 
 ---
 
