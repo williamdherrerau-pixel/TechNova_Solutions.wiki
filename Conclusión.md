@@ -1,0 +1,6 @@
+TechNova Solutions S.A.S. se consolida como una empresa emergente en el sector tecnológico colombiano, orientada a ofrecer soluciones digitales personalizadas que impulsan la transformación y la eficiencia empresarial.
+Su enfoque estratégico combina innovación tecnológica, atención al cliente y responsabilidad social, lo que le permite diferenciarse en un entorno competitivo dominado por grandes firmas y servicios estandarizados.
+
+A través de la integración de herramientas como inteligencia artificial, blockchain y automatización de procesos, la compañía no solo responde a las necesidades actuales de las pequeñas y medianas empresas, sino que también se proyecta como un aliado clave en la digitalización sostenible del país.
+
+Con una clara visión de liderazgo hacia 2030, TechNova Solutions apuesta por el crecimiento responsable, la mejora continua y la creación de valor compartido, consolidándose como un referente en el desarrollo de software y consultoría en transformación digital tanto a nivel nacional como internacional.
