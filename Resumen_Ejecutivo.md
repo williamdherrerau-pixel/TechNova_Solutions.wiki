@@ -11,4 +11,4 @@ TechNova se caracteriza por:
 - Fomentar la transformación digital accesible.
 - Mantener un compromiso ético, social y ambiental.
 
-Con una visión a 2030, la empresa se consolida como un actor clave en la modernización del ecosistema tecnológico colombiano.
+
