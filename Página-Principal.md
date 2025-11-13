@@ -16,6 +16,7 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 - [Resumen Ejecutivo](Resumen_Ejecutivo)
 - [Definición de Mercado](Definicion_de_Mercado)
 - [Filosofía del Negocio](Filosofia_del_Negocio)
+- [Metodología Ágil Utilizada](SCRUM)
 - [Estrategias de Mercado](Estrategias_de_Mercado)
 - [Plan de Mercado](Plan_de_Mercado)
 - [Plan de Producción](Plan_de_Produccion)
