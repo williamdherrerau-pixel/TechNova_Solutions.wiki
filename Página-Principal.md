@@ -13,11 +13,13 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 ---
 
 ## 📚 Contenido del Wiki
-- [Definición de mercado](Definicion_de_Mercado)
-- [Filosofía del negocio](Filosofia_del_Negocio)
-- [Estrategias de mercado](Estrategias_de_Mercado)
-- [Plan de mercado](Plan_de_Mercado)
-- [Marcas y comunicación](Marcas_y_Comunicacion)
-- [Estudio de mercado](Estudio_de_Mercado)
-- [Conclusión](Conclusión)
+- [Resumen Ejecutivo](Resumen_Ejecutivo)
+- [Definición de Mercado](Definicion_de_Mercado)
+- [Filosofía del Negocio](Filosofia_del_Negocio)
+- [Estrategias de Mercado](Estrategias_de_Mercado)
+- [Plan de Mercado](Plan_de_Mercado)
+- [Plan de Producción](Plan_de_Produccion)
+- [Plan de Recursos Humanos](Recursos_Humanos)
+- [Análisis Financiero y Punto de Equilibrio](Analisis_Financiero)
+- [Conclusión Final](Conclusión)
 
