@@ -17,11 +17,11 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 - [Definición de Mercado](Definicion_de_Mercado)
 - [Filosofía del Negocio](Filosofia_del_Negocio)
 - [Metodología Ágil Utilizada](SCRUM)
-- [Control de versiones](Control de versiones)
 - [Estrategias de Mercado](Estrategias_de_Mercado)
 - [Plan de Mercado](Plan_de_Mercado)
 - [Plan de Producción](Plan_de_Produccion)
 - [Plan de Recursos Humanos](Recursos_Humanos)
 - [Análisis Financiero y Punto de Equilibrio](Analisis_Financiero)
 - [Conclusión Final](Conclusión)
+- [Control de versiones](Control de versiones)
 
