@@ -14,6 +14,7 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 
 ## 📚 Contenido del Wiki
 - [Control de versiones](Control_de_Versiones)
+- [Gestión del conocimiento](Gestión_del_Conocimiento)
 - [Definición de Mercado](Definicion_de_Mercado)
 - [Filosofía del Negocio](Filosofia_del_Negocio)
 - [Metodología Ágil Utilizada](SCRUM)
