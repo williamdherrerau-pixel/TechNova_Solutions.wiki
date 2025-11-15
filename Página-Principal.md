@@ -23,5 +23,5 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 - [Plan de Recursos Humanos](Recursos_Humanos)
 - [Análisis Financiero y Punto de Equilibrio](Analisis_Financiero)
 - [Conclusión Final](Conclusión)
-- [Control de versiones](Control de versiones)
+
 
