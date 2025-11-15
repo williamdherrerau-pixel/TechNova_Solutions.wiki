@@ -13,7 +13,7 @@ Proporcionar soluciones tecnológicas innovadoras que optimicen la eficiencia op
 ---
 
 ## 📚 Contenido del Wiki
-- [Resumen Ejecutivo](Resumen_Ejecutivo)
+- [Control de versiones](Control_de_Versiones)
 - [Definición de Mercado](Definicion_de_Mercado)
 - [Filosofía del Negocio](Filosofia_del_Negocio)
 - [Metodología Ágil Utilizada](SCRUM)
